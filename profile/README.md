@@ -34,14 +34,14 @@
 | 档位 | 规模上限 | 核心能力 | 获取方式 |
 | :--- | :---: | :--- | :--- |
 | **免费公开社区版** | **`≤ 512` 未知量** | `ESL v2.0` + `esml-python` / `esml-julia` 一次性 `solve` / `simulate` / `check`（覆盖绝大部分课程、教材与单元设备） | [GitHub Releases](https://github.com/ai4energy/esml/releases) 免申请直下 |
-| **高校实名学术版** | **`≤ 4,096` 未知量** | 覆盖研究生课题、IEEE 118/300 与顶刊复现 | `.edu.cn` 邮箱年签免费 `.lic`（`mingtao.li@gmail.com`） |
-| **鼎拓商业版 (`ESML Pro`)** | **无上限（20 万+ 维）** | 多核并行（`--threads` / 雅可比 4× / BLT 层级 / 图分解 Schur 补）、刚性 `BDF(1..5)`、常驻 DTIL 数字孪生会话、`.esmlx`、`MMProps R6` 商业物性、`ESML Pro` 1,084 件工业模型库、EMT/HIL | 深圳鼎拓智控科技有限公司商业授权（`mingtao.li@gmail.com`） |
+| **高校实名学术版** | **`≤ 4,096` 未知量** | 覆盖研究生课题、IEEE 118/300 与顶刊复现 | `.edu.cn` 邮箱年签免费 `.lic`（`mingtao@xjtu.edu.cn`） |
+| **鼎拓商业版 (`ESML Pro`)** | **无上限（20 万+ 维）** | 多核并行（`--threads` / 雅可比 4× / BLT 层级 / 图分解 Schur 补）、刚性 `BDF(1..5)`、常驻 DTIL 数字孪生会话、`.esmlx`、`MMProps R6` 商业物性、`ESML Pro` 1,084 件工业模型库、EMT/HIL | 深圳鼎拓智控科技有限公司商业授权（`mingtao@xjtu.edu.cn`） |
 
 ---
 
 ## 教学与学术生态
 
-- **《模型代码之书 · 七种武器》**：75 卷全链路能源系统建模专著（1,179 个求解器真火验证算例）
+- **《模型代码之书 · 七种武器》**：75 卷全链路能源系统建模专著（1,179 个求解器真火验证算例，**正式出版筹备中，暂不公开全文**）
 - **[`ai4energy/turtorials`](https://github.com/ai4energy/turtorials)** · **[`ai4energy/SICP-Julia-CN`](https://github.com/ai4energy/SICP-Julia-CN)** · **[`ai4energy/TCLab.jl`](https://github.com/ai4energy/TCLab.jl)** · **[`ai4energy/labs`](https://github.com/ai4energy/labs)**
 
-> 官网：<https://www.ai4energy.cn> · 文档：<https://docs.ai4energy.cn> · 商业与学术授权联系：`mingtao.li@gmail.com`
+> 官网：<https://www.ai4energy.cn> · 文档：<https://docs.ai4energy.cn> · 商业与学术授权联系：`mingtao@xjtu.edu.cn`
