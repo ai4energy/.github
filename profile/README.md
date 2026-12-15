@@ -1,41 +1,28 @@
 <p align="center">
-  <img src="./dingming-avatar.png" alt="鼎铭 · AI4Energy" width="120" />
+  <img src="./dingming-avatar.png" alt="鼎铭 · Ai4Energy" width="116" />
 </p>
 
 <h1 align="center">Ai4Energy · 奔向智慧能源新时代</h1>
 
 <p align="center">
-  <strong>全尺度能源系统声明式建模语言、多物理场求解引擎与开源标准生态</strong><br/>
-  <a href="https://www.ai4energy.cn">官网 www.ai4energy.cn</a> ·
-  <a href="https://docs.ai4energy.cn">开发者文档 docs.ai4energy.cn</a> ·
-  <a href="https://github.com/ai4energy/esml">ESML 引擎</a> ·
-  <a href="https://github.com/ai4energy/esml-libraries">ESL v2.0 标准库</a>
+  从第一性原理重造能源系统的建模语言、多核求解内核与多介质物性底座。<br/>
+  <a href="https://www.ai4energy.cn">www.ai4energy.cn</a> ·
+  <a href="https://docs.ai4energy.cn">docs.ai4energy.cn</a> ·
+  <a href="mailto:mingtao@xjtu.edu.cn">mingtao@xjtu.edu.cn</a>
 </p>
 
 ---
 
-## 核心开源矩阵（Open-Source Flagships）
+## Core Repositories
 
-| 仓库 | 定位 | 许可 |
+| Repository | Focus | License |
 | :--- | :--- | :---: |
-| **[`ai4energy/esml-language`](https://github.com/ai4energy/esml-language)** | **ESML v2.0 冻结语言规范与 XSD**（纯 SI 声明式、混合 DAE/事件/多速率时钟、8 道零漂移闸门） | Open |
-| **[`ai4energy/esml-libraries`](https://github.com/ai4energy/esml-libraries)** | **`ESL v2.0` 开源标准模型库**（181 件精选纯 SI 模型、11 大规范域 `00-core..10-multi-energy`） | MIT |
-| **[`ai4energy/esml`](https://github.com/ai4energy/esml)** | **ESML 求解引擎公开主页**（快速上手、公开版下载与反馈入口） | Proprietary / Academic |
-| **[`ai4energy/esml-python`](https://github.com/ai4energy/esml-python)** | **ESML 官方 Python 客户端**（全命令面 + 稳定 JSON 契约） | MIT |
-| **[`ai4energy/esml-julia`](https://github.com/ai4energy/esml-julia)** | **ESML 官方 Julia 客户端**（与 `esml-python` 完全对称） | MIT |
-| **[`ai4energy/mmprops`](https://github.com/ai4energy/mmprops)** | **MMProps R6 多介质热物性引擎主页**（10 大热力学方法 / PC-SAFT / 石油 TBP Assay / 320+ BIP，配套 [`mmprops-python`](https://github.com/ai4energy/mmprops-python) & [`MMProps.jl`](https://github.com/ai4energy/MMProps.jl)） | Proprietary / MIT Clients |
-| **[`ai4energy/ai4ellm`](https://github.com/ai4energy/ai4ellm)** | **Ai4ELM 能源垂类大模型开源门面** | Open |
-| **[`ai4energy/esml-engine-julia-ref-impl`](https://github.com/ai4energy/esml-engine-julia-ref-impl)** | **《模型代码之书》纯 Julia 教学参考实现**（编译器 + 七类计算教学源码） | MIT |
+| **[`esml-language`](https://github.com/ai4energy/esml-language)** | **ESML v2.0** frozen specification & XSD (zero-drift 8 gates) | Open |
+| **[`esml-libraries`](https://github.com/ai4energy/esml-libraries)** | **`ESL v2.0`** Standard Library — 181 pure-SI models, 11 domains (`00-core..10-multi-energy`) | MIT |
+| **[`esml`](https://github.com/ai4energy/esml)** | ESML solver releases — 194,664 unknowns in 3.2 s multi-core, stiff `BDF(1..5)`, Schur DDM | Proprietary / Academic |
+| **[`esml-python`](https://github.com/ai4energy/esml-python)** · **[`esml-julia`](https://github.com/ai4energy/esml-julia)** | Official Python & Julia clients | MIT |
+| **[`mmprops`](https://github.com/ai4energy/mmprops)** | **MMProps R6** — 10 EOS/activity methods, native PC-SAFT, TBP Assay, 320+ BIP ([`mmprops-python`](https://github.com/ai4energy/mmprops-python) · [`MMProps.jl`](https://github.com/ai4energy/MMProps.jl)) | Proprietary / MIT |
+| **[`esml-engine-julia-ref-impl`](https://github.com/ai4energy/esml-engine-julia-ref-impl)** | Pure-Julia compiler & seven-task reference implementation | MIT |
+| **[`ai4ellm`](https://github.com/ai4energy/ai4ellm)** | Domain-specific energy LLM open showcase | Open |
 
----
-
-## 教学与学术生态
-
-- **《模型代码之书 · 七种武器》**：75 卷全链路能源系统建模专著（**正式出版筹备中，暂不公开全文**）
-- **[`ai4energy/turtorials`](https://github.com/ai4energy/turtorials)** · **[`ai4energy/SICP-Julia-CN`](https://github.com/ai4energy/SICP-Julia-CN)** · **[`ai4energy/TCLab.jl`](https://github.com/ai4energy/TCLab.jl)** · **[`ai4energy/labs`](https://github.com/ai4energy/labs)**
-
----
-
-## 联系与交流
-
-> 官网：<https://www.ai4energy.cn> · 文档：<https://docs.ai4energy.cn> · 学术交流与合作联系：`mingtao@xjtu.edu.cn`
+> 《模型代码之书 · 七种武器》（75 卷）正式出版筹备中，暂不公开全文。
